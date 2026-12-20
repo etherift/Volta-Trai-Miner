@@ -1,0 +1,78 @@
+PROPRIETARY SOFTWARE LICENSE AGREEMENT
+tenrai-volta-miner (v1.0.0)
+
+Copyright (c) 2026 tenrai-volta-miner Authors. All Rights Reserved.
+
+IMPORTANT: BY DOWNLOADING, INSTALLING, COPYING, OR EXECUTING THIS SOFTWARE
+("SOFTWARE"), YOU AGREE TO BE BOUND BY THE TERMS OF THIS PROPRIETARY SOFTWARE
+LICENSE AGREEMENT ("AGREEMENT"). IF YOU DO NOT AGREE TO ALL TERMS OF THIS
+AGREEMENT, DO NOT DOWNLOAD, INSTALL, OR USE THE SOFTWARE.
+
+1. GRANT OF LIMITED LICENSE
+   Subject to full compliance with this Agreement, the Licensor grants you a
+   limited, non-exclusive, non-transferable, revocable license to execute the
+   unmodified binary distribution of tenrai-volta-miner strictly for personal
+   or commercial cryptocurrency mining on compatible Tenrai (TRAI) networks.
+
+2. RESTRICTIONS
+   You may NOT, and may NOT permit or assist any third party to:
+   a. Reverse engineer, decompile, disassemble, decrypt, dump runtime memory,
+      or otherwise attempt to derive the source code, intermediate kernel
+      representations, cryptographic parameters, or internal algorithms of the
+      Software;
+   b. Modify, patch, alter, hook, wrap, or tamper with the binary, embedded
+      integrity checks, runtime assets, or execution flow;
+   c. Bypass, disable, block, redirect, intercept, or interfere with the
+      Software's built-in developer fee mechanism or network connections;
+   d. Create derivative works based on the Software or any portion thereof;
+   e. Rent, lease, sublicense, sell, or commercially rebrand the Software
+      without prior written authorization from the Licensor;
+   f. Remove, obscure, or alter any copyright, notice, checksum, or license
+      file bundled with the Software.
+
+3. DEVELOPER FEE ACKNOWLEDGEMENT
+   The Software includes a mandatory, built-in developer fee of 3.0%
+   (30 seconds per 1000-second cycle). During each developer fee window, the
+   Software directs hashpower to the developer's payout address via the
+   configured pool. By running the Software, you acknowledge and agree to this fee as consideration for the
+   limited license granted herein.
+
+4. OWNERSHIP & INTELLECTUAL PROPERTY
+   The Software is licensed, not sold. All title, ownership rights, patents,
+   copyrights, trade secrets, and other intellectual property rights in and to
+   the Software (including all compiled GPU kernels, optimizations, and
+   documentation) remain the exclusive property of the Licensor. No source
+   code license or open-source rights are granted by this Agreement.
+
+5. REDISTRIBUTION
+   Unmodified copies of the original release archive/files may be
+   redistributed strictly on a non-commercial basis, provided that:
+   a. The binary matches the original checksum listed in SHA256SUMS; and
+   b. LICENSE, README.md, run-miner.sh, and SHA256SUMS remain included and
+      completely unaltered.
+   No modified, repacked, or commercial redistribution is permitted without
+   prior written consent from the Licensor.
+
+6. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, UPTIME, PROFITABILITY, OR
+   NON-INFRINGEMENT.
+
+   YOU ASSUME ALL RISKS ASSOCIATED WITH EXECUTING THE SOFTWARE, INCLUDING
+   GPU HARDWARE STRESS, POWER CONSUMPTION, THERMAL LOAD, OVERCLOCKING OR
+   POWER-LIMIT SETTINGS, DRIVER INSTABILITY, POOL COMPATIBILITY, AND NETWORK
+   OR FINANCIAL LOSS. IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY DIRECT,
+   INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING
+   OUT OF OR IN CONNECTION WITH THE USE OR INABILITY TO USE THE SOFTWARE.
+
+7. TERMINATION
+   This Agreement terminates automatically and immediately without notice if
+   you violate any of its terms. Upon termination, you must immediately cease
+   all use of the Software and destroy all copies in your possession or
+   control.
+
+8. GENERAL
+   If any provision of this Agreement is held invalid or unenforceable, the
+   remaining provisions shall continue in full force and effect. Any rights
+   not expressly granted herein are reserved by the Licensor.
